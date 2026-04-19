@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio_4</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="icon" href="fondo_escudo.png">
+</head>
+<body>
+    <h2 class="mb-4 bg-info p-3 d-flex justify-content-center">Gestión de Usuarios</h2>
+    <div class="table-responsive">
+        <table class="table table-hover align-middle">
+            <thead class="table-light">
+                <tr>
+                    <th>IP</th>
+                    <th>Nombre</th>
+                    <th>Correo Electrónico</th>
+                    <th class="text-end">Detalles</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>192.165.10.4</td>
+                    <td>Will Smith</td>
+                    <td>willsmith@gmail.com</td>
+                    <td class="text-end">
+                        <button class="btn btn-primary btn-sm" 
+                        data-bs-toggle="offcanvas" 
+                        data-bs-target="#detallesInferiores">
+                        Ver
+                    </button>
+                </td>
+                </tr>
+                <tr>                    
+                    <td>192.165.64.7</td>
+                    <td>Roberto Garcia</td>
+                    <td>robetgarcia@gmail.com</td>
+                    <td class="text-end">
+                        <button class="btn btn-primary btn-sm" 
+                        data-bs-toggle="offcanvas" 
+                        data-bs-target="#detallesInferiores">
+                        Ver
+                        </button>
+                    </td>
+                </tr>
+                <tr>                    
+                    <td>192.165.86.3</td>
+                    <td>Mario Castañeda</td>
+                    <td>mariocastañeda@gmail.com</td>
+                    <td class="text-end">
+                        <button class="btn btn-primary btn-sm" 
+                        data-bs-toggle="offcanvas" 
+                        data-bs-target="#detallesInferiores">
+                        Ver
+                        </button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <nav class="fixed-bottom">
+        <ul class="pagination justify-content-center">
+            <li class="page-item disabled"><a  href="#" class="page-link">Anterior</a></li>
+            <li class="page-item active"><a  href="#" class="page-link">1</a></li>
+            <li class="page-item active"><a  href="#" class="page-link">2</a></li>
+            <li class="page-item active"><a  href="#" class="page-link">Siguiente</a></li>
+        </ul>
+    </nav>
+    <div class="container mt-5">
+        <div class="offcanvas offcanvas-bottom bg-dark text-white" id="detallesInferiores" tabindex="-1">
+            <div class="offcanvas-header">
+            <h5 class="offcanvas-title">Información</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+            </div>
+            <div class="offcanvas-body">
+                <div class="container-fluid">
+                    <h6>Detalles completos del usuario</h6>
+                    <p class="text-secondary">Se mostrara los detalles del trafico del usuario</p>
+                    <hr class="border-secondary">
+                    <p>Estado: inactivo</p>
+                    <p>ultima conexión: Hace 3 min</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js
+    "></script>
+</div>
+</body>
+</html>
